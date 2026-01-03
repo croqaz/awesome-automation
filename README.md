@@ -20,6 +20,7 @@
 * [Runnerty](https://github.com/runnerty/runnerty) - (local app) Orchestrator of processes, open source tool which allows you to manage and plan workflows and processes.
 * [Stamplay](https://stamplay.com) - (cloud) Automate your business. Eliminate manual work.
 * [Tideflow](https://github.com/tideflow-io/tideflow) - (local, cloud) Realtime, open source workflows execution and monitorization web application. As easy as drag & drop.
+* [Vedika API](https://vedika.io) - (cloud, API) B2B Vedic astrology API platform with AI chatbot integration. 108+ endpoints, 22 languages, 97% accuracy. Integrates with Zapier, n8n, Make, and any automation platform via REST API.
 * [WinAutomation](http://winautomation.com) - (windows app) Automate any desktop application, automate your web processes, Macros, Task Scheduler, Email automation, Excel automation, Files & Folders automation, etc.
 * [Zapier](https://zapier.com) - (cloud) Easy automation for busy people. Zapier moves info between web apps automatically, so you can focus on your most important work. More than 1,000 web apps working together.
 * [zzBots](https://www.zzbots.com) - (cloud) Let Our Software Bots Save You Time.
