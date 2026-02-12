@@ -19,6 +19,7 @@
 * [RoboTask](https://robotask.com) - (windows app) Automate repetitive tasks on your Windows PC, ranging from simply launching applications, to checking email, moving or backing up files to uploading or downloading, sending email and much more.
 * [Runnerty](https://github.com/runnerty/runnerty) - (local app) Orchestrator of processes, open source tool which allows you to manage and plan workflows and processes.
 * [Stamplay](https://stamplay.com) - (cloud) Automate your business. Eliminate manual work.
+* [Taskade](https://taskade.com/automate) - AI-powered workflow automation with durable execution, branching/looping/filtering, 100+ integrations, and custom AI agents.
 * [Tideflow](https://github.com/tideflow-io/tideflow) - (local, cloud) Realtime, open source workflows execution and monitorization web application. As easy as drag & drop.
 * [WinAutomation](http://winautomation.com) - (windows app) Automate any desktop application, automate your web processes, Macros, Task Scheduler, Email automation, Excel automation, Files & Folders automation, etc.
 * [Zapier](https://zapier.com) - (cloud) Easy automation for busy people. Zapier moves info between web apps automatically, so you can focus on your most important work. More than 1,000 web apps working together.
